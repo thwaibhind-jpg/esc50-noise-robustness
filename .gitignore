@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# data and large arrays stay out of the repository
+ESC-50-master/
+*.npy
+*.npz
+runs*/
